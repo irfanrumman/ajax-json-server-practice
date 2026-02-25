@@ -1,0 +1,31 @@
+{
+  "books": [
+    {
+      "id": "1",
+      "titel": "jakarta",
+      "author": "hablu"
+    },
+    {
+      "id": "2",
+      "titel": "Hasna Hena",
+      "author": "Babu"
+    },
+    {
+      "id": "3",
+      "titel": "Lablu",
+      "author": "Katru"
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "titel": "Irfan",
+      "author": "irfan@gamil.com"
+    },
+    {
+      "id": "2",
+      "titel": "Saka",
+      "author": "saka@gmail.com"
+    }
+  ]
+}

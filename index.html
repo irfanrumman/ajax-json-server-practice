@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>add practice</title>
+    <link rel="stylesheet" href="https://matcha.mizu.sh/matcha.css" />
+  </head>
+  <body>
+    <div id="container">
+      <h1>Add Data</h1>
+      <label for="category">Category</label>
+      <select name="category" id="category">
+        <option value="books">Book</option>
+        <option value="users">User</option>
+      </select>
+      <input type="text" id="titel" placeholder="Name" />
+      <input type="text" id="author" placeholder="Email/Author" />
+      <button type="button" id="btn">Add Data</button>
+      <hr />
+      <div>
+        <h1>Delete Data</h1>
+        <label for="category">Category</label>
+        <select name="category" id="categorydel">
+          <option value="" selected disabled>select a category</option>
+          <option value="books">Book</option>
+          <option value="users">User</option>
+        </select>
+        <select name="" id="selectData"></select>
+        <button type="button" id="btnDel">Delete Data</button>
+      </div>
+    </div>
+    <script src="./json-server.js"></script>
+  </body>
+</html>
